@@ -1,4 +1,3 @@
-# Palo Alto
 |Number   |Title   |Address   |🚶🏿‍♀️ Minutes to Next|🚶🏿‍♀️ Miles to Next|
 |---|---|---|---|---|
 1 | Mitchell Park | [3700 Middlefield Rd, Palo Alto, CA 94303-4714](https://goo.gl/maps/329p86FbC2Ka1XBj6) | 50 | 2.5
