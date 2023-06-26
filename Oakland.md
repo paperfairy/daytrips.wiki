@@ -1,5 +1,3 @@
-# Oakland List
-
 Number | Title |   | 🚶🏿‍♀️ Minutes to Next | 🚶🏿‍♀️ Miles to Next
 -- | -- | -- | -- | --
 1 | Home | [1401 Jackson St, Oakland, CA 94612, USA]() | 0:07 | 0.31
